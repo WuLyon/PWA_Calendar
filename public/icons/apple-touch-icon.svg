@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="PWA 日历备忘录图标">
+  <rect width="180" height="180" rx="40" fill="#ffffff"/>
+  <rect x="28" y="42" width="124" height="104" rx="20" fill="#f2f2f7"/>
+  <rect x="28" y="42" width="124" height="34" rx="20" fill="#007aff"/>
+  <circle cx="58" cy="98" r="8" fill="#34c759"/>
+  <circle cx="90" cy="98" r="8" fill="#ff9500"/>
+  <circle cx="122" cy="98" r="8" fill="#af52de"/>
+  <path d="M54 126h48M54 140h68" stroke="#000000" stroke-width="8" stroke-linecap="round"/>
+</svg>
